@@ -1,1 +1,11 @@
-Welcome to the Ingenieria_de_Software wiki!
+# PROYECTO LABORALINK
+
+# INTEGRANTES
+* Juan Sebastián Estacio juan.estacioenri@campusucc.edu.co
+* Andres Fernando Agreda andres.agredab@campusucc.edu.co
+* Miguel Angel Pantoja miguel.pantojag@campusucc.edu.co
+
+# LABORALINK
+Proyecto Laboralink
+
+Universidad Cooperativa de Colombia Campus Pasto. 2024
